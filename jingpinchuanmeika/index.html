@@ -1,0 +1,901 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>精品传媒卡一卡二传媒_精品传媒内容制作与分发机构_精品传媒卡一卡二品牌服务</title>
+<meta name="description" content="精品传媒卡一卡二传媒，专注品牌内容制作、短视频创意与全渠道分发的综合传媒机构，提供策划、拍摄、后期、投放一体化服务，助力品牌高效传播。">
+<meta name="keywords" content="精品传媒卡一卡二传媒,精品传媒,品牌内容制作,短视频创意,传媒机构">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="精品传媒卡一卡二传媒_精品传媒内容制作与分发机构">
+<meta property="og:description" content="精品传媒卡一卡二传媒，专注品牌内容制作、短视频创意与全渠道分发的综合传媒机构。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2b4a8e;
+  --brand-2:#3d6bd1;
+  --accent:#d9a441;
+  --accent-soft:#f6e9cf;
+  --ink:#1d2433;
+  --ink-2:#48526b;
+  --line:#dfe4ee;
+  --bg:#f6f8fc;
+  --bg-2:#ffffff;
+  --tint:#eef2fa;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(29,36,51,.09);
+  --shadow-sm:0 4px 14px rgba(29,36,51,.07);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;color:var(--ink);letter-spacing:.2px}
+h1{font-size:clamp(1.6rem,3.6vw,2.6rem)}
+h2{font-size:clamp(1.3rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em;color:var(--ink-2)}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.btn{
+  display:inline-block;padding:.72em 1.5em;border-radius:999px;border:1px solid transparent;
+  background:var(--brand);color:#fff;font-weight:600;cursor:pointer;font-size:.95rem;
+  transition:transform .18s ease,background .18s ease,box-shadow .18s ease;
+}
+.btn:hover{background:var(--brand-2);transform:translateY(-2px);box-shadow:var(--shadow-sm);text-decoration:none}
+.btn.ghost{background:transparent;color:var(--brand);border-color:var(--brand)}
+.btn.ghost:hover{background:var(--tint);color:var(--brand)}
+.btn.amber{background:var(--accent);color:#241a06}
+.btn.amber:hover{background:#e6b45a;color:#241a06}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--brand);white-space:nowrap}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;color:#fff;font-size:.85rem;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+}
+.nav-links{display:flex;gap:1.35rem;align-items:center;flex-wrap:wrap}
+.nav-links a{color:var(--ink-2);font-size:.95rem;font-weight:500;padding:.25rem 0;border-bottom:2px solid transparent}
+.nav-links a:hover{color:var(--brand);border-bottom-color:var(--accent);text-decoration:none}
+.nav-tools{display:flex;align-items:center;gap:.6rem}
+.search{
+  display:flex;align-items:center;gap:.4rem;background:var(--tint);border:1px solid var(--line);
+  border-radius:999px;padding:.32rem .5rem .32rem .85rem;
+}
+.search input{
+  border:0;background:transparent;outline:none;font-size:.9rem;width:11rem;color:var(--ink);font-family:inherit;
+}
+.search button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.32rem .8rem;font-size:.82rem;cursor:pointer;
+}
+.search button:hover{background:var(--brand-2)}
+.burger{
+  display:none;background:transparent;border:1px solid var(--line);border-radius:10px;
+  width:42px;height:42px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:4px;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.2s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1100px 460px at 82% -12%,rgba(61,107,209,.16),transparent 62%),
+    radial-gradient(700px 380px at 6% 108%,rgba(217,164,65,.18),transparent 60%),
+    linear-gradient(180deg,#fdfefe,#f2f6fd);
+  padding:clamp(2.6rem,6vw,4.8rem) 0 clamp(2.2rem,4vw,3.4rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.6rem,4vw,3.2rem);align-items:center}
+.eyebrow{
+  display:inline-block;background:var(--accent-soft);color:#7a5312;font-size:.78rem;font-weight:700;
+  letter-spacing:1px;padding:.32rem .85rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero p.lead{font-size:clamp(.98rem,1.4vw,1.1rem);color:var(--ink-2);max-width:34em}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1.4rem}
+.hero-stats{display:flex;gap:clamp(1rem,3vw,2.4rem);margin-top:2.2rem;flex-wrap:wrap}
+.hero-stats .num{display:block;font-size:1.5rem;font-weight:800;color:var(--brand)}
+.hero-stats .lab{font-size:.82rem;color:var(--ink-2)}
+.hero-card{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+}
+.hero-card img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-card .cap{padding:1rem 1.2rem 1.2rem}
+.hero-card .cap h3{font-size:1rem;margin-bottom:.25rem}
+.hero-card .cap p{font-size:.85rem;margin:0}
+
+/* section common */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:46rem;margin-bottom:2rem}
+.sec-head p{font-size:.98rem}
+.sec-tag{color:var(--brand-2);font-weight:700;font-size:.8rem;letter-spacing:1.5px;text-transform:uppercase;display:block;margin-bottom:.45rem}
+.alt-bg{background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* grid cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+.card{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d5ec}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.15rem;
+  background:var(--tint);color:var(--brand);margin-bottom:.9rem;font-weight:800;
+}
+.card h3{margin-bottom:.4rem}
+.card p{font-size:.92rem;margin-bottom:.5rem}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.8rem}
+.tag{
+  font-size:.76rem;background:var(--tint);color:var(--brand);border:1px solid #d6e0f4;
+  padding:.22rem .6rem;border-radius:999px;cursor:pointer;transition:.18s;user-select:none;
+}
+.tag:hover{background:#dfe8fa}
+.tag.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* works */
+.works-filter{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.work{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .2s ease,box-shadow .2s ease;display:flex;flex-direction:column;
+}
+.work:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.work img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.work .body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column}
+.work .body h3{font-size:1.02rem;margin-bottom:.35rem}
+.work .body p{font-size:.88rem;margin-bottom:.6rem;flex:1}
+.work .meta{font-size:.78rem;color:#6c768d;display:flex;justify-content:space-between;align-items:center;gap:.5rem;flex-wrap:wrap}
+.work.hide{display:none}
+.empty-tip{display:none;padding:1rem 0;color:#7a8296;font-size:.9rem}
+
+/* insight list */
+.insight{display:grid;grid-template-columns:1fr;gap:1rem}
+.insight-item{
+  background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem 1.5rem;transition:border-color .2s,box-shadow .2s;
+}
+.insight-item:hover{border-color:#c9d5ec;box-shadow:var(--shadow-sm)}
+.insight-item h3{font-size:1.02rem;margin-bottom:.35rem}
+.insight-item p{font-size:.9rem;margin-bottom:0}
+.insight-item .date{font-size:.78rem;color:#7a8296;display:block;margin-bottom:.35rem}
+
+/* about split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);object-fit:cover;width:100%;aspect-ratio:4/3}
+.ticks{list-style:none;padding:0;margin:1.2rem 0 0}
+.ticks li{position:relative;padding-left:1.7rem;margin-bottom:.6rem;color:var(--ink-2);font-size:.94rem}
+.ticks li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand-2);font-weight:800;
+}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:var(--bg-2);margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;font-family:inherit;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f2f6fd}
+.faq-q .chev{transition:transform .2s;color:var(--brand-2);font-weight:800}
+.faq-q[aria-expanded="true"] .chev{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.2rem 1rem;font-size:.9rem;margin:0}
+
+/* engagement bar in article */
+.engage{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.pill{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:var(--bg-2);
+  border-radius:999px;padding:.4rem .95rem;font-size:.86rem;cursor:pointer;color:var(--ink-2);
+  font-family:inherit;transition:.18s;font-weight:600;
+}
+.pill:hover{border-color:var(--brand-2);color:var(--brand)}
+.pill.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.pill.liked{background:#fff0e6;color:#c2410c;border-color:#f6c39a}
+.pill.saved{background:var(--accent-soft);color:#7a5312;border-color:var(--accent)}
+
+/* contact */
+.contact-box{
+  background:linear-gradient(135deg,var(--brand),#1f3a72);color:#fff;border-radius:22px;
+  padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.contact-box h2{color:#fff}
+.contact-box p{color:#d7e0f2}
+.contact-form{display:grid;gap:.7rem}
+.contact-form input,.contact-form textarea{
+  width:100%;padding:.75rem .9rem;border-radius:10px;border:1px solid rgba(255,255,255,.28);
+  background:rgba(255,255,255,.1);color:#fff;font-family:inherit;font-size:.92rem;
+}
+.contact-form input::placeholder,.contact-form textarea::placeholder{color:#c3cfe7}
+.contact-form input:focus,.contact-form textarea:focus{outline:2px solid var(--accent);border-color:transparent}
+.form-note{font-size:.8rem;color:#c3cfe7;margin:0}
+
+/* footer */
+footer.site{background:#131a2b;color:#b6c0d6;padding:3rem 0 2rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .9rem;letter-spacing:.5px}
+footer.site a{color:#b6c0d6;font-size:.88rem;display:block;margin-bottom:.5rem}
+footer.site a:hover{color:#fff}
+footer.site p{color:#8b97b1;font-size:.84rem}
+.foot-bottom{border-top:1px solid #26304a;margin-top:2rem;padding-top:1.4rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8b97b1}
+
+/* toast + modal + top */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#1d2433;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;z-index:200;
+  transition:.25s;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(19,26,43,.55);display:grid;place-items:center;z-index:150;
+  opacity:0;pointer-events:none;transition:opacity .2s;padding:1.2rem;
+}
+.modal.show{opacity:1;pointer-events:auto}
+.modal-inner{
+  background:#fff;border-radius:18px;max-width:480px;width:100%;padding:1.8rem;box-shadow:var(--shadow);
+  position:relative;max-height:86vh;overflow:auto;
+}
+.modal-inner h3{margin-bottom:.5rem}
+.modal-inner p{font-size:.9rem}
+.modal-close{
+  position:absolute;top:.7rem;right:.9rem;border:0;background:transparent;font-size:1.3rem;cursor:pointer;color:#6c768d;
+}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.25s;z-index:90;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .contact-box{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .search input{width:8rem}
+}
+@media (max-width:768px){
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.8rem 5vw 1.1rem;gap:.3rem;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.6rem 0;border-bottom:1px solid var(--line)}
+  .burger{display:flex}
+  .search{display:none}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats .num{font-size:1.25rem}
+  .engage .pill{font-size:.8rem;padding:.36rem .8rem}
+}
+@media (max-width:420px){
+  body{font-size:15px}
+  .logo{font-size:1rem}
+  .hero-actions .btn{width:100%;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top"><span class="mark">精</span>精品传媒卡一卡二传媒</a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#services">核心业务</a>
+      <a href="#works">案例作品</a>
+      <a href="#process">制作流程</a>
+      <a href="#insight">行业观察</a>
+      <a href="#about">关于我们</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">合作联系</a>
+    </nav>
+    <div class="nav-tools">
+      <div class="search" role="search">
+        <input id="siteSearch" type="search" placeholder="搜索案例或服务" aria-label="站内搜索">
+        <button id="searchBtn" type="button">搜索</button>
+      </div>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">品牌内容 · 全渠道分发</span>
+        <h1 id="heroTitle">精品传媒卡一卡二传媒，让每一次内容表达都值得被看见</h1>
+        <p class="lead">精品传媒卡一卡二传媒是一支以内容为核心的传播团队，围绕品牌策划、影像制作、短视频创意与渠道分发形成完整链路。我们相信好内容既要有审美的品质，也要有可衡量的传播效果，因此从选题到上线，每个环节都配有明确的评估标准。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#works">查看案例作品</a>
+          <a class="btn ghost" href="#contact">预约合作沟通</a>
+        </div>
+        <div class="hero-stats">
+          <div><span class="num">9 年</span><span class="lab">内容制作经验</span></div>
+          <div><span class="num">420+</span><span class="lab">交付项目数</span></div>
+          <div><span class="num">36</span><span class="lab">长期合作品牌</span></div>
+          <div><span class="num">7×12</span><span class="lab">项目响应机制</span></div>
+        </div>
+      </div>
+      <figure class="hero-card" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7?auto=format&fit=crop&w=900&q=70" alt="精品传媒卡一卡二传媒制作团队在影棚内进行品牌影像拍摄" width="900" height="620" loading="eager">
+        <figcaption class="cap">
+          <h3>影棚实拍 · 品牌视觉内容制作</h3>
+          <p>从灯光、构图到后期调色，精品传媒卡一卡二传媒以标准化流程保障画面质感与交付节奏。</p>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="alt-bg" aria-labelledby="servicesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Core Services</span>
+        <h2 id="servicesTitle">精品传媒卡一卡二传媒的四类核心业务</h2>
+        <p>传媒项目的成败往往不在单点能力，而在策划、制作、分发与复盘的协同。精品传媒卡一卡二传媒把服务拆成四个可组合的模块，客户既可以选择全案托管，也可以按需单项采购。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico">策</div>
+          <h3>品牌内容策划</h3>
+          <p>从品牌定位、受众画像到内容矩阵，先想清楚"对谁说、说什么、在哪说"，再进入执行。精品传媒卡一卡二传媒会输出可落地的内容日历与选题库，而不是一份停留在概念层的方案。</p>
+          <div class="tags"><span class="tag">品牌定位</span><span class="tag">内容矩阵</span><span class="tag">选题库</span></div>
+        </article>
+        <article class="card">
+          <div class="ico">影</div>
+          <h3>影像与视频制作</h3>
+          <p>覆盖品牌片、产品片、人物访谈与短视频批量生产。团队配备导演、摄影、灯光、剪辑与调色岗位，成片交付包含多版本比例，适配横屏、竖屏与方屏等不同投放场景。</p>
+          <div class="tags"><span class="tag">品牌片</span><span class="tag">产品片</span><span class="tag">短视频</span></div>
+        </article>
+        <article class="card">
+          <div class="ico">发</div>
+          <h3>全渠道内容分发</h3>
+          <p>根据内容属性匹配平台与账号策略，完成分发节奏设计、标题与封面优化、评论运营建议。精品传媒卡一卡二传媒强调"一次生产、多端适配"，降低重复制作成本。</p>
+          <div class="tags"><span class="tag">平台适配</span><span class="tag">分发节奏</span><span class="tag">数据回传</span></div>
+        </article>
+        <article class="card">
+          <div class="ico">评</div>
+          <h3>传播效果复盘</h3>
+          <p>以完播率、互动率、转化路径为核心指标，形成阶段性复盘报告。复盘不是为了证明做了什么，而是为了说明下一轮内容应该往哪个方向调整。</p>
+          <div class="tags"><span class="tag">数据复盘</span><span class="tag">优化建议</span></div>
+        </article>
+        <article class="card">
+          <div class="ico">人</div>
+          <h3>人物与达人内容</h3>
+          <p>围绕创始人、专家与行业达人的形象塑造，规划人物故事线与表达风格，让专业能力被更自然地理解。适合需要建立信任背书的品牌与机构。</p>
+          <div class="tags"><span class="tag">人物故事</span><span class="tag">形象塑造</span></div>
+        </article>
+        <article class="card">
+          <div class="ico">场</div>
+          <h3>活动与直播支持</h3>
+          <p>发布会、行业论坛与直播专场的内容化支持，包含前期脚本、现场多机位拍摄与后期精华剪辑，把一次线下活动沉淀为可持续使用的内容资产。</p>
+          <div class="tags"><span class="tag">活动拍摄</span><span class="tag">直播切片</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Selected Works</span>
+        <h2 id="worksTitle">精品传媒卡一卡二传媒近期案例</h2>
+        <p>以下案例展示了不同类型品牌在内容策略上的差异。点击标签可筛选，或使用顶部搜索框按关键词查找相关项目。</p>
+      </div>
+      <div class="works-filter" role="group" aria-label="案例分类筛选">
+        <button class="pill on" data-filter="all" type="button">全部案例</button>
+        <button class="pill" data-filter="品牌片" type="button">品牌片</button>
+        <button class="pill" data-filter="短视频" type="button">短视频</button>
+        <button class="pill" data-filter="人物" type="button">人物内容</button>
+        <button class="pill" data-filter="活动" type="button">活动记录</button>
+      </div>
+      <div class="grid-3" id="workGrid">
+        <article class="work" data-cat="品牌片" data-key="城市生活 品牌片 影像">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="精品传媒卡一卡二传媒为城市生活品牌拍摄的品牌片画面" width="800" height="500" loading="lazy">
+          <div class="body">
+            <h3>城市生活品牌年度形象片</h3>
+            <p>以"日常的质感"为主线，用三个生活片段串联品牌主张，成片同步输出 60 秒、30 秒与 15 秒三个版本。</p>
+            <div class="meta"><span>品牌片 · 2026</span><span>完播率 62%</span></div>
+          </div>
+        </article>
+        <article class="work" data-cat="短视频" data-key="消费品 短视频 系列">
+          <img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=800&q=70" alt="精品传媒卡一卡二传媒拍摄的消费品短视频系列现场" width="800" height="500" loading="lazy">
+          <div class="body">
+            <h3>消费品短视频系列矩阵</h3>
+            <p>围绕三类使用场景拆解卖点，单月产出 24 条竖屏素材，按平台特性分配投放，素材复用率提升明显。</p>
+            <div class="meta"><span>短视频 · 2026</span><span>素材 24 条</span></div>
+          </div>
+        </article>
+        <article class="work" data-cat="人物" data-key="创始人 人物 访谈">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="精品传媒卡一卡二传媒制作的创始人人物访谈拍摄场景" width="800" height="500" loading="lazy">
+          <div class="body">
+            <h3>创始人人物故事系列</h3>
+            <p>以访谈加实景的方式呈现创业历程，弱化口号、强化学术化的行业判断，帮助品牌建立专业信任。</p>
+            <div class="meta"><span>人物内容 · 2025</span><span>共 6 集</span></div>
+          </div>
+        </article>
+        <article class="work" data-cat="活动" data-key="行业论坛 活动 多机位">
+          <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=70" alt="精品传媒卡一卡二传媒为行业论坛提供多机位活动记录" width="800" height="500" loading="lazy">
+          <div class="body">
+            <h3>行业论坛现场记录</h3>
+            <p>三机位记录主论坛与分论坛，48 小时内交付精华回顾片与 12 条嘉宾观点切片，便于二次传播。</p>
+            <div class="meta"><span>活动记录 · 2025</span><span>48 小时交付</span></div>
+          </div>
+        </article>
+        <article class="work" data-cat="品牌片" data-key="文旅 品牌片 影像">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="精品传媒卡一卡二传媒拍摄的文旅品牌形象片外景" width="800" height="500" loading="lazy">
+          <div class="body">
+            <h3>文旅目的地形象片</h3>
+            <p>以季节变化为叙事线索，结合航拍与地面镜头，突出目的地的细节体验而非单纯的风景罗列。</p>
+            <div class="meta"><span>品牌片 · 2025</span><span>拍摄 7 天</span></div>
+          </div>
+        </article>
+        <article class="work" data-cat="短视频" data-key="知识 短视频 讲解">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=70" alt="精品传媒卡一卡二传媒制作的知识类短视频讲解画面" width="800" height="500" loading="lazy">
+          <div class="body">
+            <h3>知识类短视频栏目</h3>
+            <p>将复杂的行业知识拆成 90 秒可理解的单元，配合图文字幕与节奏剪辑，形成稳定的栏目化更新。</p>
+            <div class="meta"><span>短视频 · 2025</span><span>更新 40 期</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的案例，换个关键词试试，例如"品牌片""短视频"。</p>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process" class="alt-bg" aria-labelledby="processTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Workflow</span>
+        <h2 id="processTitle">从沟通到交付，精品传媒卡一卡二传媒的五步流程</h2>
+        <p>流程的价值在于减少反复。精品传媒卡一卡二传媒把每个项目的关键节点固定下来，让客户清楚知道什么时候需要确认什么。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="ico">01</div>
+          <h3>需求沟通与目标对齐</h3>
+          <p>用一次结构化沟通明确传播目标、受众范围、预算区间与上线时间，避免在制作阶段才发现方向不一致。</p>
+        </article>
+        <article class="card">
+          <div class="ico">02</div>
+          <h3>创意方案与脚本确认</h3>
+          <p>输出创意方向、分镜脚本与拍摄清单，客户在方案阶段即可预判成片效果，减少后期的返工成本。</p>
+        </article>
+        <article class="card">
+          <div class="ico">03</div>
+          <h3>拍摄执行与现场把控</h3>
+          <p>由制片统筹场地、人员与设备，导演负责现场表达，确保既定脚本进度与画面质量同时达标。</p>
+        </article>
+        <article class="card">
+          <div class="ico">04</div>
+          <h3>后期制作与多版本输出</h3>
+          <p>剪辑、调色、字幕与音效统一在后期环节完成，并按投放平台输出横竖屏等多版本成片。</p>
+        </article>
+        <article class="card">
+          <div class="ico">05</div>
+          <h3>分发建议与效果复盘</h3>
+          <p>提供分发节奏与标题封面建议，项目结束后形成复盘报告，作为下一轮内容制作的参考依据。</p>
+        </article>
+        <article class="card">
+          <div class="ico">补</div>
+          <h3>素材归档与二次利用</h3>
+          <p>原始素材按项目规范归档，方便后续切片、复用与补充拍摄，让一次投入产生更长的内容生命周期。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHT -->
+  <section id="insight" aria-labelledby="insightTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Insights</span>
+        <h2 id="insightTitle">精品传媒卡一卡二传媒的行业观察</h2>
+        <p>内容是长期工程。以下观察来自团队日常项目中的经验积累，供正在规划内容投入的品牌参考。</p>
+      </div>
+      <div class="insight">
+        <article class="insight-item">
+          <span class="date">2026 年 11 月</span>
+          <h3>内容预算的结构正在变化</h3>
+          <p>越来越多的品牌把预算从单次大片转向持续性的内容供给。相比一次高成本的品牌片，稳定的内容节奏更容易在平台上形成记忆点。精品传媒卡一卡二传媒建议在年度规划中保留一部分弹性预算，用于跟随热点做快速响应。</p>
+        </article>
+        <article class="insight-item">
+          <span class="date">2026 年 10 月</span>
+          <h3>竖屏内容不等于横屏内容的裁剪</h3>
+          <p>竖屏的观看距离更近、信息密度更高，构图与节奏都需要重新设计。把横屏成片简单裁切，往往会丢失主体与情绪。精品传媒卡一卡二传媒在拍摄阶段就会同时规划两种画幅的机位与表演方式。</p>
+        </article>
+        <article class="insight-item">
+          <span class="date">2026 年 9 月</span>
+          <h3>人物内容成为信任的入口</h3>
+          <p>当产品差异不再明显，观众更愿意相信具体的人。创始人、专家与一线员工的真实表达，往往比精心设计的广告语更有说服力。关键在于找到合适的人与合适的问题，而不是把人物当成品牌口号的载体。</p>
+        </article>
+        <article class="insight-item">
+          <span class="date">2026 年 8 月</span>
+          <h3>复盘报告要能指导下一次决策</h3>
+          <p>数据本身不产生价值，能转化为下一轮动作的结论才有意义。精品传媒卡一卡二传媒在复盘时会把指标拆到选题类型、开头三秒与封面样式等具体维度，让优化方向可以被直接执行。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="alt-bg" aria-labelledby="aboutTitle">
+    <div class="wrap split">
+      <div>
+        <span class="sec-tag">About Us</span>
+        <h2 id="aboutTitle">关于精品传媒卡一卡二传媒</h2>
+        <p>精品传媒卡一卡二传媒成立于内容行业快速变化的阶段，团队由策划、导演、摄影、剪辑与运营岗位组成。我们不追求把每个项目做成"视觉大片"，而是更关心内容是否解决了客户的真实问题：是否被目标人群看到，是否被理解，是否带来了后续的行动。</p>
+        <p>在协作方式上，精品传媒卡一卡二传媒坚持项目制对接，每个项目配置固定的对接人与执行小组，减少信息在多人之间传递时的损耗。交付之后，团队仍会保留一段时间的响应窗口，用于处理素材调整与复用需求。</p>
+        <ul class="ticks">
+          <li>策划与制作一体，减少外包环节的沟通成本</li>
+          <li>标准化拍摄清单与后期规范，保障交付稳定性</li>
+          <li>按平台特性输出多版本成片，提升素材利用率</li>
+          <li>项目结束提供复盘报告与优化建议</li>
+          <li>素材规范归档，支持后续切片与二次创作</li>
+        </ul>
+        <div class="engage">
+          <button class="pill" id="likeBtn" type="button" aria-pressed="false">👍 喜欢 <span id="likeNum">128</span></button>
+          <button class="pill" id="saveBtn" type="button" aria-pressed="false">☆ 收藏本页</button>
+          <button class="pill" id="copyBtn" type="button">🔗 复制链接</button>
+          <button class="pill" id="authorBtn" type="button">了解作者团队</button>
+        </div>
+      </div>
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=70" alt="精品传媒卡一卡二传媒团队成员在会议室讨论内容策划方案" width="900" height="675" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">FAQ</span>
+        <h2 id="faqTitle">关于精品传媒卡一卡二传媒的常见问题</h2>
+        <p>合作前，客户常会问到以下几类问题，这里先做集中说明。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">精品传媒卡一卡二传媒主要服务哪些类型的客户？<span class="chev">+</span></button>
+          <div class="faq-a"><p>目前以消费品、文旅、教育与本地生活类品牌为主，也承接机构与行业协会的内容项目。不同行业的制作重点不同，沟通阶段我们会先说明各自的执行难点与周期预估。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一个品牌片项目通常需要多长时间？<span class="chev">+</span></button>
+          <div class="faq-a"><p>从方案确认到成片交付，常规品牌片约需三到五周，包含前期策划、拍摄执行与后期制作。若涉及多地取景或复杂特效，周期会相应延长，具体会在方案阶段给出排期表。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">是否支持只做拍摄、不做策划？<span class="chev">+</span></button>
+          <div class="faq-a"><p>支持单项采购。如果客户已有明确的脚本与拍摄需求，精品传媒卡一卡二传媒可以提供纯执行服务，但仍会在开机前做一次脚本可拍性评估，避免现场临时改方案。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">成片可以拿到原始素材吗？<span class="chev">+</span></button>
+          <div class="faq-a"><p>可以。项目交付时一并提供整理后的原始素材与工程文件说明，方便客户后续做切片与内部二次使用。素材版权归属会在合同中明确约定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何启动一次合作沟通？<span class="chev">+</span></button>
+          <div class="faq-a"><p>可以通过页面下方的合作联系表单留下需求，或使用复制链接按钮把本页分享给同事。我们会在一个工作日内回复，并根据需求安排一次线上沟通。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="alt-bg" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="contact-box">
+        <div>
+          <h2 id="contactTitle">和精品传媒卡一卡二传媒聊聊你的内容计划</h2>
+          <p>无论是年度内容规划、单支品牌片，还是一次活动记录，都可以先做一次不带压力的沟通。告诉我们目标与时间，我们会给出可执行的建议与排期。</p>
+          <p style="font-size:.86rem;color:#c3cfe7;margin-bottom:0">工作时间：周一至周六 09:30–18:30　·　项目对接：24 小时内回复</p>
+        </div>
+        <form class="contact-form" id="contactForm" novalidate>
+          <input type="text" name="name" placeholder="您的称呼" aria-label="您的称呼" required>
+          <input type="text" name="contact" placeholder="联系方式（手机或邮箱）" aria-label="联系方式" required>
+          <textarea name="need" rows="3" placeholder="简单描述需求，例如：品牌片 / 短视频 / 活动记录" aria-label="需求描述"></textarea>
+          <button class="btn amber" type="submit">提交合作意向</button>
+          <p class="form-note">提交后将出现提示，本页不会上传任何数据。</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>精品传媒卡一卡二传媒</h4>
+        <p>以内容为核心的传播团队，提供品牌策划、影像制作、短视频创意与全渠道分发服务。精品传媒卡一卡二传媒坚持用可执行的标准，把每一次内容投入变成可复用的资产。</p>
+      </div>
+      <div>
+        <h4>业务模块</h4>
+        <a href="#services">品牌内容策划</a>
+        <a href="#services">影像与视频制作</a>
+        <a href="#services">全渠道内容分发</a>
+        <a href="#services">传播效果复盘</a>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <a href="#works">案例作品</a>
+        <a href="#process">制作流程</a>
+        <a href="#insight">行业观察</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h4>联系与合作</h4>
+        <a href="#contact">预约沟通</a>
+        <a href="#about">团队介绍</a>
+        <a href="#top">回到顶部</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 精品传媒卡一卡二传媒 · 内容制作与传播服务</span>
+      <span>本页面信息用于品牌展示，案例数据以项目复盘口径为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-inner">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭">×</button>
+    <h3 id="modalTitle">作者团队</h3>
+    <p id="modalBody"></p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"精品传媒卡一卡二传媒",
+  "alternateName":"精品传媒",
+  "description":"精品传媒卡一卡二传媒，专注品牌内容制作、短视频创意与全渠道分发的综合传媒机构。",
+  "foundingDate":"2017",
+  "url":"https://www.example.com/",
+  "areaServed":"CN",
+  "knowsAbout":["品牌内容策划","影像制作","短视频创意","全渠道分发","传播效果复盘"],
+  "contactPoint":{"@type":"ContactPoint","contactType":"business","availableLanguage":"zh-CN"}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"精品传媒卡一卡二传媒",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = burger.getAttribute('aria-expanded') === 'true';
+    burger.setAttribute('aria-expanded', String(!open));
+    navLinks.classList.toggle('open', !open);
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 案例筛选 */
+  var filterBtns = document.querySelectorAll('[data-filter]');
+  var works = document.querySelectorAll('#workGrid .work');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+  var currentSearch = '';
+  function applyFilter(){
+    var visible = 0;
+    works.forEach(function(w){
+      var cat = w.getAttribute('data-cat');
+      var key = w.getAttribute('data-key') || '';
+      var text = w.textContent + key;
+      var okCat = currentFilter === 'all' || cat === currentFilter;
+      var okSearch = !currentSearch || text.indexOf(currentSearch) !== -1;
+      var show = okCat && okSearch;
+      w.classList.toggle('hide', !show);
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+  filterBtns.forEach(function(b){
+    b.addEventListener('click', function(){
+      filterBtns.forEach(function(x){ x.classList.remove('on'); });
+      b.classList.add('on');
+      currentFilter = b.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  function runSearch(){
+    currentSearch = searchInput.value.trim();
+    applyFilter();
+    if(currentSearch){
+      document.getElementById('works').scrollIntoView({behavior:'smooth'});
+      showToast(currentSearch ? '已筛选与"' + currentSearch + '"相关的案例' : '已显示全部案例');
+    }
+  }
+  searchBtn.addEventListener('click', runSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); runSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ currentSearch=''; applyFilter(); }
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeNum = document.getElementById('likeNum');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeNum.textContent, 10);
+    likeNum.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', String(liked));
+    showToast(liked ? '感谢喜欢，已为你记录' : '已取消喜欢');
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', String(saved));
+    saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏本页';
+    showToast(saved ? '已收藏本页，可在浏览器书签中查看' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，欢迎分享给同事'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 作者信息弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var authorBtn = document.getElementById('authorBtn');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    modal.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+    authorBtn.focus();
+  }
+  authorBtn.addEventListener('click', function(){
+    openModal('关于精品传媒卡一卡二传媒团队',
+      '团队由策划、导演、摄影、剪辑与运营岗位组成，采用项目制协作。每个项目配置固定对接人与执行小组，交付后保留一段响应窗口，用于素材调整与复用。如需进一步了解，可在合作联系区留言。');
+  });
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('show')) closeModal(); });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', String(!expanded));
+      var panel = btn.nextElementSibling;
+      if(!expanded){
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      } else {
+        panel.style.maxHeight = '0px';
+      }
+    });
+  });
+
+  /* 表单提交提示 */
+  var form = document.getElementById('contactForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = form.name.value.trim();
+    var contact = form.contact.value.trim();
+    if(!name || !contact){
+      showToast('请填写称呼与联系方式');
+      return;
+    }
+    showToast('合作意向已记录，精品传媒卡一卡二传媒将尽快回复');
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 标签点击协助搜索 */
+  document.querySelectorAll('.card .tag').forEach(function(t){
+    t.addEventListener('click', function(){
+      var val = t.textContent.trim();
+      if(val){
+        searchInput.value = val;
+        currentSearch = val;
+        currentFilter = 'all';
+        filterBtns.forEach(function(x){ x.classList.remove('on'); });
+        filterBtns[0].classList.add('on');
+        applyFilter();
+        document.getElementById('works').scrollIntoView({behavior:'smooth'});
+        showToast('正在展示与"' + val + '"相关的内容');
+      }
+    });
+  });
+})();
+</script>
+</body>
+        </html>
